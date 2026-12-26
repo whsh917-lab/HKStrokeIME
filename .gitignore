@@ -1,0 +1,13 @@
+portable_data/user_dict.json
+portable_data/portable_path.txt
+build/
+dist/
+data/raw/
+*.o
+*.obj
+*.tmp
+*.log
+*.bak
+*.user
+.DS_Store
+Thumbs.db

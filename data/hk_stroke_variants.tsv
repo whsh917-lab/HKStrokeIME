@@ -1,0 +1,214 @@
+# Hong Kong Education Bureau stroke-order differences & common alternate stroke orders
+# Format: char<TAB>stroke_code<TAB>optional_freq_boost<TAB>note
+# Stroke digits: 1=橫(一) 2=豎(丨) 3=撇(丿) 4=點/捺(丶) 5=折(フ)
+# Strictly full-stroke sequences (NO 3+3 truncation).
+
+# --- High-frequency Cantonese/HK grammatical & colloquial chars (with HK alternate orders & freq boosts) ---
+冇	1352	0	HK alternate order (橫撇折豎)
+冇	1325	1800000	HK primary (橫撇豎折)
+冇	1335	1800000	CNS alternate (橫撇撇折)
+嘅	25132511351535	4200000	HK/Cantonese particle 嘅
+嘅	25132511151535	0	alternate inner order
+咗	25113121	2000000	Cantonese past marker 咗
+咗	25131121	0	alternate 左 (撇先於橫)
+哋	251121525	1200000	Cantonese plural 哋
+嗰	2513225122511	1300000	Cantonese demonstrative 嗰
+啲	25132511354	2100000	Cantonese classifier 啲
+啲	25132511354	0	alternate 勺
+喺	25132134314234	1400000	Cantonese locative 喺
+咁	25112211	2200000	Cantonese 咁 (sweet radical)
+咁	25112211	0	standard
+咁	25112121	0	common handwriting order
+唔	2511251251	5800000	Cantonese negation 唔
+唔	2511251215	0	alternate 吾 bottom
+佢	3212511	5500000	Cantonese 3rd person 佢
+佢	321515	0	alternate 巨 stroke order
+佢	3215121	0	common 巨 handwriting
+睇	251114351523	1500000	Cantonese look 睇
+睇	251113451523	0	alternate 弟 dots (撇點)
+瞓	251114111251322	400000	Cantonese sleep 瞓
+瞓	251114111251232	0	alternate 川 inner order
+搵	1212534125221	600000	Cantonese find 搵
+搵	1512534125221	0	CNS 提=5
+拎	12134454	150000	Cantonese carry 拎
+拎	12134154	0	alternate 令
+攞	1212522155444432411121	120000	Cantonese take 攞
+搞	1214125125251	250000	Cantonese do/mess 搞
+傾	3215132511134	200000	Cantonese chat 傾
+諗	411125134454544	350000	Cantonese think 諗
+諗	411125134154544	0	alternate 念
+識	4111251414312511534	400000	know 識
+識	4111251414312511543	0	CNS 戈 order
+幫	12112112432511252	300000	help 幫
+買	252212511134	450000	buy 買
+賣	121252212511134	300000	sell 賣
+寫	445321511354444	300000	write 寫
+寫	445321151354444	0	alternate 臼 order
+飲	344511543534	280000	drink 飲
+飲	341511543534	0	HK 橫勾 alternate
+食	344511534	450000	eat 食
+食	341511534	0	HK alternate
+事	12515112	700000	matter 事
+電	1452444425115	400000	electric 電
+電	1452444425115	0	alternate 雨 dots
+腦	3511555325341	250000	brain/computer 腦
+腦	35115553251341	0	alternate
+機	1234554554134534	500000	machine 機
+話	4111251312251	700000	say 話
+講	41112511122125121	650000	speak 講
+講	41112511122125211	0	alternate 冓 inner
+聽	1221113121122522114544	500000	listen 聽
+行	332112	650000	walk/go 行
+走	1212134	450000	go/run 走
+返	1354454	300000	return 返
+返	3354454	0	HK alternate 反 (撇先)
+屋	513154121	350000	house 屋
+企	342121	320000	stand/home 企
+街	332121121112	280000	street 街
+靚	112125112511135	220000	pretty 靚
+靚	112135112511135	0	CNS alternate
+勁	155512153	200000	awesome 勁
+爽	13434343434	100000	refreshing 爽
+煩	4334132511134	150000	annoying 煩
+嬲	25121535312512153	120000	angry 嬲
+驚	21213525131341211254444	220000	scared 驚
+慌	4421212415325	100000	panic 慌
+慌	4241212415325	0	alternate 忄
+笑	3143143134	320000	laugh 笑
+喊	251131251534	160000	cry/shout 喊
+
+# --- Classic HK EDB vs mainland vs handwriting stroke-order differences ---
+心	4544	550000	standard 心
+心	3544	0	alternate first dot as 撇
+心	4454	0	alternate two dots before hook
+必	45434	250000	HK EDB standard 必
+必	43544	0	mainland standard 必
+必	45344	0	alternate 必
+必	45443	0	CNS 必
+必	35444	0	alternate handwriting 必
+火	4334	220000	standard 火
+火	3434	0	mainland/common alternate 火
+方	4153	350000	HK EDB standard 方
+方	4135	0	alternate 方 (撇 before 折)
+王	1121	300000	standard 王
+王	1211	0	common handwriting 王
+戈	1534	20000	HK standard 戈
+戈	1543	0	CNS alternate 戈
+馬	2111254444	200000	HK/CNS 馬
+馬	1211254444	0	mainland/alternate 馬
+馬	2121154444	0	alternate 馬 (vertical-first top)
+魚	35251214444	180000	standard 魚
+魚	35251124444	0	alternate 田 inner order
+鳥	32511154444	120000	standard 鳥
+鳥	32511514444	0	alternate 鳥
+齒	212134341343452	60000	HK standard 齒
+齒	212113434343452	0	alternate 齒
+鬼	325113554	150000	HK standard 鬼
+鬼	3251213554	0	alternate 鬼
+骨	255452511	100000	HK/common 骨
+骨	2512453544	0	alternate 骨
+骨	2512453541	0	alternate 骨 bottom
+黃	122112512134	200000	standard 黃
+黃	122125121134	0	alternate 黃
+黑	254311214444	200000	standard 黑
+黑	254312114444	0	alternate 黑 (土 before 里)
+黑	251211214444	0	common handwriting 黑
+龍	4143125111515111	180000	HK standard 龍
+龍	4143135441515111	0	CNS 龍
+母	55414	150000	HK EDB 母 (點橫點)
+母	55441	0	mainland 母 (點點橫)
+女	531	400000	standard 女
+女	513	0	common alternate 女
+萬	122251125214	200000	alternate 萬
+萬	2112251125214	0	standard 萬
+力	53	300000	standard 力
+力	35	0	alternate 力
+九	35	280000	standard 九
+九	53	0	common alternate 九
+也	525	350000	standard 也
+也	552	0	common alternate 也
+已	515	250000	standard 已
+己	515	250000	standard 己
+巴	5215	150000	standard 巴
+巴	5125	0	common alternate 巴
+長	12111534	400000	mainland/common 長
+長	21111534	0	HK/CNS 長
+車	1251112	300000	standard 車
+車	1251121	0	alternate 車
+門	25112511	250000	HK EDB standard 門
+門	22511251	0	alternate 門
+非	21112111	180000	HK standard 非
+非	31112111	0	CNS 非
+飛	534353432	180000	HK standard 飛
+飛	534335342	0	CNS 飛
+風	353251214	280000	HK/common 風
+風	351251214	0	CNS 風
+高	4125125251	350000	standard 高
+高	4125125125	0	alternate 高
+鬥	2112111212	80000	standard 鬥
+兩	12523434	320000	standard 兩
+兩	12534342	0	alternate 兩
+為	435554444	450000	HK standard 為
+為	415554444	0	alternate 為
+為	345554444	0	alternate 為
+裏	4125111213534	250000	HK standard 裏
+裏	4125112113534	0	alternate 裏
+着	43111225111	200000	HK standard 着
+着	43111325111	0	alternate 着
+區	12512512515	180000	standard 區
+成	135534	380000	HK standard 成
+成	135543	0	CNS 成
+感	1312514544534	320000	HK standard 感
+感	1312514544543	0	CNS 感
+我	3121534	12000000	HK standard 我
+我	3151543	0	CNS 我
+或	12511534	280000	HK standard 或
+或	12511543	0	CNS 或
+戰	2512512511121534	160000	HK standard 戰
+戰	2512512511121543	0	CNS 戰
+戲	21531512514311534	180000	HK standard 戲
+戲	21531512514311543	0	CNS 戲
+左	13121	1400000	standard 左
+左	31121	0	alternate 左
+右	13251	500000	standard 右
+右	31251	0	alternate 右
+有	132511	3200000	standard 有
+有	312511	0	alternate 有
+上	211	1100000	standard 上
+上	121	0	common alternate 上
+五	1251	350000	standard 五
+五	1521	0	common alternate 五
+出	52252	900000	standard 出
+出	25252	0	common alternate 出 (center vertical first)
+凸	21251	40000	standard 凸
+凹	25521	40000	standard 凹
+凹	25251	0	common alternate 凹
+凹	25151	0	HK alternate 凹
+巨	1515	60000	standard 巨
+巨	12511	0	HK/CNS 巨
+巨	1512	0	common alternate 巨
+世	12215	350000	standard 世
+世	22115	0	alternate 世
+片	3215	180000	standard 片
+瓜	33544	80000	standard 瓜
+鼠	3215115445445	60000	standard 鼠
+
+# --- Explicit full-stroke entries & alternate orders for HK profanity (incl. CJK Ext B) ---
+屌	513251252	280000	HK profanity 屌 (尸+吊)
+屌	513251252	0	verified full stroke
+𨳒	25112511534	200000	HK profanity 𨳒 (門+刀) — alternate
+𨳒	25112511234	0	alternate 刀
+撚	121354413444444	220000	HK profanity 撚 (扌+然)
+撚	151354413444444	0	CNS 提=5 撚
+𨳍	2511251115	180000	HK profanity 𨳍 (門+七)
+柒	441125134	80000	HK profanity 柒 (alternate 氵+七+木)
+柒	441121534	0	alternate 柒
+𨶙	25112511545441515	160000	HK profanity 𨶙 (門+能)
+鳩	3532511154444	150000	HK profanity 鳩 (九+鳥)
+鳩	5332511154444	0	alternate 九 order in 鳩
+尻	51335	60000	HK profanity 尻 (尸+九)
+尻	51353	0	alternate 九 order in 尻
+閪	25112511125351	170000	HK profanity 閪 (門+西)
+屄	51344534	60000	HK profanity 屄 (尸+穴)
+𨳊	2511251135	140000	HK profanity 𨳊 (門+九)
+𨳊	2511251153	0	alternate 九 order in 𨳊
